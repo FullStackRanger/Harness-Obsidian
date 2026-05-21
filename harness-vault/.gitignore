@@ -1,0 +1,11 @@
+# Obsidian local state (per-machine, not shareable)
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+
+# Installer backups
+.claude/commands/*.bak.*
+
+# OS noise
+.DS_Store
+Thumbs.db
